@@ -1,0 +1,34 @@
+{
+  "name": "har-file-sanitizer-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI for redacting cookies, bearer tokens, JWTs, API keys, and PII from HTTP Archive (.har) captures with residual leak auditing.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "har-file-sanitizer-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "har",
+    "sanitizer",
+    "redaction",
+    "devtools",
+    "privacy",
+    "security",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/har-sanitizer/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/har-file-sanitizer-cli.git"
+  },
+  "dependencies": {}
+}
